@@ -1,0 +1,7 @@
+{
+  "name": "Silent Sync",
+  "description": "A modern schedule manager for classes and prayer times that helps you stay focused. Features AI schedule parsing and visual silent status tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
